@@ -26,7 +26,7 @@ shell: ## Open a shell in the container
 
 clean: ## Remove containers, images, and volumes
 	docker-compose down -v
-	docker rmi strava-sorter_strava-webapp 2>/dev/null || true
+	docker rmi strava-dashboard_strava-webapp 2>/dev/null || true
 
 rebuild: ## Rebuild and restart the container
 	docker-compose up -d --build

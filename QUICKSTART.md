@@ -16,7 +16,7 @@
 ### Step 2: Install Dependencies
 
 ```bash
-cd /Users/bix/Projects/strava-sorter
+cd /Users/bix/Projects/strava-dashboard
 pip install -r requirements.txt
 ```
 
@@ -34,7 +34,7 @@ python webapp.py
 You'll see:
 ```
 ======================================================================
-Strava Activity Sorter Web App
+Strava Activity Dashboard Web App
 ======================================================================
 
 1. Make sure you've set the Authorization Callback Domain

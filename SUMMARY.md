@@ -52,7 +52,7 @@ A complete web application for analyzing Strava running data with two main featu
 ## File Structure
 
 ```
-strava-sorter/
+strava-dashboard/
 ├── app.py              # CLI version with auto OAuth
 ├── webapp.py           # Flask web application ⭐
 ├── keys.py             # API credentials (gitignored)

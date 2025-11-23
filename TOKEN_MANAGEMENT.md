@@ -50,7 +50,7 @@ All three are saved to `strava_tokens.json` (which is gitignored).
 
 ### Location
 
-- Saved in project root: `/Users/bix/Projects/strava-sorter/strava_tokens.json`
+- Saved in project root: `/Users/bix/Projects/strava-dashboard/strava_tokens.json`
 - **Gitignored** - Won't be committed to version control
 - **Persistent** - Survives between runs
 

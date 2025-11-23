@@ -4,7 +4,7 @@
 
 1. **Make sure you're set up:**
    ```bash
-   cd /Users/bix/Projects/strava-sorter
+   cd /Users/bix/Projects/strava-dashboard
    pip install -r requirements.txt
    ```
 

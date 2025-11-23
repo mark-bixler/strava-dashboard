@@ -3,7 +3,7 @@
 ## Run the webapp:
 
 ```bash
-cd /Users/bix/Projects/strava-sorter
+cd /Users/bix/Projects/strava-dashboard
 python webapp.py
 ```
 

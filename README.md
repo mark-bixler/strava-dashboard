@@ -1,4 +1,4 @@
-# Strava Sorter
+# Strava Dashboard
 
 A Python tool to fetch and filter Strava running activities based on specific criteria.
 
