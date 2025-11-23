@@ -4,4 +4,8 @@
 keys.py
 __pycache__
 strava_tokens.json
+strava_tokens.backup.json
 strava_activities.csv
+
+# Docker
+.dockerignore

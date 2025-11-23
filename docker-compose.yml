@@ -1,0 +1,20 @@
+services:
+  strava-webapp:
+    build: .
+    container_name: strava-running-analytics
+    ports:
+      - "8080:5000"
+    volumes:
+      # Mount token file to persist between container restarts
+      - ./strava_tokens.json:/app/strava_tokens.json
+    environment:
+      - FLASK_ENV=production
+      - FLASK_DEBUG=0
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import requests; requests.get('http://localhost:5000', timeout=2)"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+
